@@ -280,8 +280,8 @@ rsync -avz --delete --progress \
 Alternativa com scp:
 
 ```bash
-scp -r index.html styles.css script.js media usuario@177.153.59.199:/var/www/vhosts/aikidotemplodojo/
-
+scp -r index.html styles.css script.js media root@177.153.59.199:/var/www/vhosts/aikidotemplodojo/
+scp -r index.html styles.css script.js media uroot@177.153.59.199:/var/www/vhosts/aikidotemplodojo/
 ```
 
 Opcional: limpar cache do navegador com hard refresh (Ctrl+F5) para validar alteracoes.
